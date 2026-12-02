@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thisismohsenz.github.io/sitemap.xml
